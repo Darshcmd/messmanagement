@@ -19,6 +19,18 @@ A **full-stack hostel mess management system** for VIT students to view weekly m
 - **Admin Panel** — Manage users, menus, and schedules
 - **Responsive UI** — Works on desktop and mobile
 
+<p align="center">
+  <img src="docs/images/01-menu-tiffins.png" alt="A cupboard of tiffin stacks sorted by Men or Women and Veg or Non-Veg; a small black creature carries off one seven-tier stack tagged week 2, one tier per day" width="100%">
+</p>
+
+*Gender, food category and week pick one stack: seven days of breakfast, lunch, snacks and dinner.*
+
+<p align="center">
+  <img src="docs/images/02-laundry-line.png" alt="A looping clothesline with garments numbered 2 to 7; a small black creature on a stool drops the room 512 bundle into the day 3 sack, marked rooms 356 to 541, which comes back on days 10, 17 and 24" width="100%">
+</p>
+
+*Your room number is matched to a room range to find your laundry days. Shown: Hostel A, room 512.*
+
 ---
 
 ## Tech Stack
@@ -48,6 +60,12 @@ messmanagement/
 │   └── init.sql         # Initialization script
 └── README.md
 ```
+
+<p align="center">
+  <img src="docs/images/03-serving-hatch.png" alt="A serving hatch with one big pot labelled MySQL; the admin ladles SQL in from one side while a student opens a tap marked refresh to fill a steel thali on the other" width="100%">
+</p>
+
+*Admin and students share one MySQL database: SQL changes go in on one side, and students see them on the next load or refresh.*
 
 ---
 
@@ -117,6 +135,12 @@ Open your browser at `http://localhost:3000`
 | Admin | `admin` | `admin123` |
 | Student | `student1` | `student123` |
 
+<p align="center">
+  <img src="docs/images/04-laundry-chute.png" alt="A laundry chute with login at the top splitting in two; a small black creature sets the role lever so the bundle slides to the student side with a single thali instead of the admin side with a tall pile of thalis and a pot" width="100%">
+</p>
+
+*One login, two dashboards: students get one week's menu and their hostel's laundry schedule, admins get every entry plus the SQL panel.*
+
 ---
 
 ## Future Enhancements
@@ -161,4 +185,6 @@ This project is for educational purposes at VIT Vellore.
 **Developer:** Darsh Soni  
 **GitHub:** [@Darshcmd](https://github.com/Darshcmd)  
 **Email:** soni.darsh2004@gmail.com
+
+Illustrations in the style of [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) by Ian (MIT).
 ```
