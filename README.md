@@ -20,16 +20,16 @@ A **full-stack hostel mess management system** for VIT students to view weekly m
 - **Responsive UI** — Works on desktop and mobile
 
 <p align="center">
-  <img src="docs/images/01-menu-tiffins.png" alt="A cupboard of tiffin stacks sorted by Men or Women and Veg or Non-Veg; a small black creature carries off one seven-tier stack tagged week 2, one tier per day" width="100%">
+  <img src="docs/images/01-week-of-thalis.png" alt="Seven steel thalis seen from above, Monday to Sunday, beside an order slip ticked Men, Veg and Week 1. Each plate names three lunch dishes, from rajma curry, veg pulao and butter milk on Monday to paneer butter masala, dum veg biryani and mint butter milk on Sunday" width="100%">
 </p>
 
-*Gender, food category and week pick one stack: seven days of breakfast, lunch, snacks and dinner.*
+*Gender, food category and week pick the menu. Shown: three dishes from each lunch in the seed data; the plates are illustrative.*
 
 <p align="center">
-  <img src="docs/images/02-laundry-line.png" alt="A looping clothesline with garments numbered 2 to 7; a small black creature on a stool drops the room 512 bundle into the day 3 sack, marked rooms 356 to 541, which comes back on days 10, 17 and 24" width="100%">
+  <img src="docs/images/02-laundry-month.png" alt="Hostel A's laundry month as five clotheslines. Each garment is a day, and each column is a room range. A key tagged A-512 marks rooms 356 to 541, whose days 3, 10, 17 and 24 are highlighted. Days 1, 8, 15, 22 and 29 to 31 have bare pegs" width="100%">
 </p>
 
-*Your room number is matched to a room range to find your laundry days. Shown: Hostel A, room 512.*
+*Your room number is matched to a room range to find your laundry days. Shown: Hostel A from the seed data, with room 512; bare pegs are days with no laundry.*
 
 ---
 
@@ -62,10 +62,10 @@ messmanagement/
 ```
 
 <p align="center">
-  <img src="docs/images/03-serving-hatch.png" alt="A serving hatch with one big pot labelled MySQL; the admin ladles SQL in from one side while a student opens a tap marked refresh to fill a steel thali on the other" width="100%">
+  <img src="docs/images/03-one-store-two-views.png" alt="A two-tier steel tiffin carrier labelled MySQL holds mess_menu, 56 rows, and laundry_schedule, 162 rows. On the student side sit one plate and one folded cloth, for 1 menu and 1 hostel; on the admin side, stacks for 8 menus and 7 hostels. A ladle marked writes with SQL tips into the carrier" width="100%">
 </p>
 
-*Admin and students share one MySQL database: SQL changes go in on one side, and students see them on the next load or refresh.*
+*Both views read the same two tables. Students see one week's menu and one hostel's laundry; admins see every entry and make changes with SQL. Counts are from the seed data.*
 
 ---
 
@@ -135,12 +135,6 @@ Open your browser at `http://localhost:3000`
 | Admin | `admin` | `admin123` |
 | Student | `student1` | `student123` |
 
-<p align="center">
-  <img src="docs/images/04-laundry-chute.png" alt="A laundry chute with login at the top splitting in two; a small black creature sets the role lever so the bundle slides to the student side with a single thali instead of the admin side with a tall pile of thalis and a pot" width="100%">
-</p>
-
-*One login, two dashboards: students get one week's menu and their hostel's laundry schedule, admins get every entry plus the SQL panel.*
-
 ---
 
 ## Future Enhancements
@@ -185,6 +179,4 @@ This project is for educational purposes at VIT Vellore.
 **Developer:** Darsh Soni  
 **GitHub:** [@Darshcmd](https://github.com/Darshcmd)  
 **Email:** soni.darsh2004@gmail.com
-
-Illustrations in the style of [Ian Xiaohei Illustrations](https://github.com/helloianneo/ian-xiaohei-illustrations) by Ian (MIT).
 ```
